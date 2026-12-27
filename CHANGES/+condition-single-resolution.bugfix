@@ -1,0 +1,1 @@
+Fixed the Simple API resolving the repository version twice per conditional request. The ETag and Last-Modified callbacks now share one resolution, removing two database queries from every request, including every 304 response.
